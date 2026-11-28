@@ -16,7 +16,9 @@ from bs4 import BeautifulSoup
 from PIL import Image, ImageOps
 
 LISTS = ["https://www.dogdrip.net/dogdrip?sort_index=popular&page=1",
-         "https://www.dogdrip.net/dogdrip?sort_index=popular&page=2"]
+         "https://www.dogdrip.net/dogdrip?sort_index=popular&page=2",
+         "https://m.humoruniv.com/board/list.html?table=pds",
+         "https://m.humoruniv.com/board/list.html?table=pds&pg=1"]
 REFERENCE_ARTWORK = ((0x07170FB5E576361F, 0.64, 0.70),
                      (0x000C76772D9A6401, 0.98, 1.02))
 EXCLUDED_ARTWORK = ((0x0F3C18D1C336930F, 0.68, 0.73),
