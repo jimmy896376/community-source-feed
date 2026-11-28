@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:32:30.111080+00:00",
+  "generated_at": "2026-11-28T18:00:15.046442+00:00",
   "videos": [
     {
       "video_id": "h5HabIjyBBQ",
@@ -40,14 +40,6 @@
       "channel": "NBA",
       "published_at": "2026-11-28T05:18:20+00:00",
       "url": "https://www.youtube.com/watch?v=KVmlKZ_Tfs0"
-    },
-    {
-      "video_id": "4tm1xEoj8wk",
-      "title": "PELICANS at CLIPPERS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | November 27, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-11-28T05:12:42+00:00",
-      "url": "https://www.youtube.com/watch?v=4tm1xEoj8wk"
     },
     {
       "video_id": "3U9EM7ewB88",
@@ -162,28 +154,12 @@
       "url": "https://www.youtube.com/watch?v=A1bKwah986Q"
     },
     {
-      "video_id": "uKoikYl0jJo",
-      "title": "Croatia v Cuba | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-26T19:03:11+00:00",
-      "url": "https://www.youtube.com/watch?v=uKoikYl0jJo"
-    },
-    {
       "video_id": "yOL4auO8M1s",
       "title": "Tarik Skubal's MLB career highlights! (Mets signed 2x Cy Young winner to 9-year deal)",
       "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
       "channel": "MLB",
       "published_at": "2026-11-26T01:00:34+00:00",
       "url": "https://www.youtube.com/watch?v=yOL4auO8M1s"
-    },
-    {
-      "video_id": "kYFgY_aYohs",
-      "title": "[26/27 UCL] 인터 밀란 vs 슈투트가르트 하이라이트｜SPOTV FOOTBALL",
-      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
-      "channel": "SPOTV",
-      "published_at": "2026-11-26T00:57:47+00:00",
-      "url": "https://www.youtube.com/watch?v=kYFgY_aYohs"
     }
   ]
 }
