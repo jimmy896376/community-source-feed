@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-01T12:12:02.514261+00:00",
+  "generated_at": "2026-12-02T01:38:54.208452+00:00",
   "videos": [
+    {
+      "video_id": "1k20wuo_RL8",
+      "title": "[DFB-포칼] 16강 바이에른 뮌헨 vs 헤르타 2분 하이라이트",
+      "channel_id": "UCnBht7BrOx-A328KFXgysqQ",
+      "channel": "쿠팡플레이 스포츠",
+      "published_at": "2026-12-01T23:12:16+00:00",
+      "url": "https://www.youtube.com/watch?v=1k20wuo_RL8"
+    },
+    {
+      "video_id": "XNBENygo258",
+      "title": "South Africa vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T22:54:44+00:00",
+      "url": "https://www.youtube.com/watch?v=XNBENygo258"
+    },
+    {
+      "video_id": "ctQWNl9QlPw",
+      "title": "Uzbekistan vs Ghana Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T19:40:53+00:00",
+      "url": "https://www.youtube.com/watch?v=ctQWNl9QlPw"
+    },
+    {
+      "video_id": "pIhm6HZ95Ps",
+      "title": "Venezuela v Algeria | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T18:50:37+00:00",
+      "url": "https://www.youtube.com/watch?v=pIhm6HZ95Ps"
+    },
+    {
+      "video_id": "exNDOfdsp-Q",
+      "title": "France v Uganda | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T18:35:26+00:00",
+      "url": "https://www.youtube.com/watch?v=exNDOfdsp-Q"
+    },
+    {
+      "video_id": "hBQsBwqxvS8",
+      "title": "Papua New Guinea v Chinese Taipei Highlights FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T18:20:25+00:00",
+      "url": "https://www.youtube.com/watch?v=hBQsBwqxvS8"
+    },
+    {
+      "video_id": "Xz9XCLc1o8I",
+      "title": "Egypt v Colombia | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T18:10:24+00:00",
+      "url": "https://www.youtube.com/watch?v=Xz9XCLc1o8I"
+    },
+    {
+      "video_id": "W8m20hyzfgg",
+      "title": "Greece v Ecuador | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T17:50:11+00:00",
+      "url": "https://www.youtube.com/watch?v=W8m20hyzfgg"
+    },
+    {
+      "video_id": "G8akIJw27GY",
+      "title": "Serbia v China PR | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T17:30:06+00:00",
+      "url": "https://www.youtube.com/watch?v=G8akIJw27GY"
+    },
+    {
+      "video_id": "mXTLQaEUoVs",
+      "title": "Korea Republic v Japan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T17:15:07+00:00",
+      "url": "https://www.youtube.com/watch?v=mXTLQaEUoVs"
+    },
+    {
+      "video_id": "KfW9w-lP7Hs",
+      "title": "Mali v Dominican Republic | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T17:00:27+00:00",
+      "url": "https://www.youtube.com/watch?v=KfW9w-lP7Hs"
+    },
+    {
+      "video_id": "GSZemW4tfwk",
+      "title": "Australia v Senegal | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-01T16:40:25+00:00",
+      "url": "https://www.youtube.com/watch?v=GSZemW4tfwk"
+    },
     {
       "video_id": "aJz-qcKyXMI",
       "title": "Argentina’s Incredible Fightback Against Egypt | FIFA World Cup 2026 EXTENDED HIGHLIGHTS",
@@ -16,54 +112,6 @@
       "channel": "FIFA",
       "published_at": "2026-12-01T06:30:15+00:00",
       "url": "https://www.youtube.com/watch?v=iTLw9widZFw"
-    },
-    {
-      "video_id": "Xy2RTxtXDvA",
-      "title": "EXTENDED: THUNDER at NETS | FULL GAME HIGHLIGHTS | November 30, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-01T05:05:38+00:00",
-      "url": "https://www.youtube.com/watch?v=Xy2RTxtXDvA"
-    },
-    {
-      "video_id": "8XRMkfbrNm4",
-      "title": "EXTENDED: LAKERS at ROCKETS | FULL GAME HIGHLIGHTS | November 30, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-01T05:04:46+00:00",
-      "url": "https://www.youtube.com/watch?v=8XRMkfbrNm4"
-    },
-    {
-      "video_id": "esiHKlt13Fg",
-      "title": "CELTICS at MAVERICKS | FULL GAME HIGHLIGHTS | November 30, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-01T03:51:56+00:00",
-      "url": "https://www.youtube.com/watch?v=esiHKlt13Fg"
-    },
-    {
-      "video_id": "9ENvOG2qOng",
-      "title": "SPURS at BUCKS | FULL GAME HIGHLIGHTS | November 30, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-01T03:29:06+00:00",
-      "url": "https://www.youtube.com/watch?v=9ENvOG2qOng"
-    },
-    {
-      "video_id": "eTZyU0ErSjI",
-      "title": "LAKERS at ROCKETS | FULL GAME HIGHLIGHTS | November 30, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-01T03:20:33+00:00",
-      "url": "https://www.youtube.com/watch?v=eTZyU0ErSjI"
-    },
-    {
-      "video_id": "I2z9s3ptGtg",
-      "title": "THUNDER at NETS | FULL GAME HIGHLIGHTS | November 30, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-01T03:08:09+00:00",
-      "url": "https://www.youtube.com/watch?v=I2z9s3ptGtg"
     },
     {
       "video_id": "R0_hSXBe4Mo",
@@ -82,92 +130,12 @@
       "url": "https://www.youtube.com/watch?v=hlSIg-5i5aI"
     },
     {
-      "video_id": "B7WqglXu7uA",
-      "title": "Chile v Morocco | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-30T19:00:09+00:00",
-      "url": "https://www.youtube.com/watch?v=B7WqglXu7uA"
-    },
-    {
-      "video_id": "aUKZhamj0u4",
-      "title": "Mexico v Argentina | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-30T18:40:34+00:00",
-      "url": "https://www.youtube.com/watch?v=aUKZhamj0u4"
-    },
-    {
-      "video_id": "1fgYaNNS83s",
-      "title": "Republic of Ireland v Côte d'Ivoire | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-30T17:20:30+00:00",
-      "url": "https://www.youtube.com/watch?v=1fgYaNNS83s"
-    },
-    {
-      "video_id": "pW6TvgpSM6Y",
-      "title": "Belgium v Saudi Arabia | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-30T16:15:23+00:00",
-      "url": "https://www.youtube.com/watch?v=pW6TvgpSM6Y"
-    },
-    {
-      "video_id": "JldIa-pCM6k",
-      "title": "Brazil v Mozambique | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-30T16:01:10+00:00",
-      "url": "https://www.youtube.com/watch?v=JldIa-pCM6k"
-    },
-    {
-      "video_id": "r-zLpkWMpFg",
-      "title": "Croatia v Uruguay | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-30T15:35:27+00:00",
-      "url": "https://www.youtube.com/watch?v=r-zLpkWMpFg"
-    },
-    {
-      "video_id": "VoKyXTu9qH4",
-      "title": "Italy v Tajikistan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-30T15:10:27+00:00",
-      "url": "https://www.youtube.com/watch?v=VoKyXTu9qH4"
-    },
-    {
-      "video_id": "Rdm_xCQZYIU",
-      "title": "Switzerland v Colombia | Round of 16 | 2026 World Cup EXTENDED HIGHLIGHTS",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-30T06:30:24+00:00",
-      "url": "https://www.youtube.com/watch?v=Rdm_xCQZYIU"
-    },
-    {
       "video_id": "36oZ-clBzvI",
       "title": "[26/27 세리에A] 13R 코모 vs 유벤투스 3분 하이라이트｜SPOTV FOOTBALL",
       "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
       "channel": "SPOTV",
       "published_at": "2026-11-30T05:00:19+00:00",
       "url": "https://www.youtube.com/watch?v=36oZ-clBzvI"
-    },
-    {
-      "video_id": "gYgisl-JGXk",
-      "title": "GOALS & HIGHLIGHTS | Iran 2 - 2 New Zealand | 2026 World Cup",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-30T02:30:09+00:00",
-      "url": "https://www.youtube.com/watch?v=gYgisl-JGXk"
-    },
-    {
-      "video_id": "wz8MXEXUQ8w",
-      "title": "Last Dance For Ronaldo | Portugal v Spain | 2026 World Cup EXTENDED HIGHLIGHTS",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-11-29T22:30:36+00:00",
-      "url": "https://www.youtube.com/watch?v=wz8MXEXUQ8w"
     },
     {
       "video_id": "xwM0OljOXVA",
