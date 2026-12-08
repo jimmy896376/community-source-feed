@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-07T13:10:25.410566+00:00",
+  "generated_at": "2026-12-08T01:33:22.146822+00:00",
   "videos": [
+    {
+      "video_id": "abBhkNe0fy8",
+      "title": "Croatia Claim Their First Win Of The 2026 World Cup | Panama v Croatia | 2026 World Cup Highlights",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-07T20:30:24+00:00",
+      "url": "https://www.youtube.com/watch?v=abBhkNe0fy8"
+    },
+    {
+      "video_id": "Ul8D8NgLeX4",
+      "title": "Spain v Argentina | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-07T19:19:31+00:00",
+      "url": "https://www.youtube.com/watch?v=Ul8D8NgLeX4"
+    },
+    {
+      "video_id": "mv5f9Cgh7fE",
+      "title": "Mali v Senegal | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-07T17:43:16+00:00",
+      "url": "https://www.youtube.com/watch?v=mv5f9Cgh7fE"
+    },
+    {
+      "video_id": "JGb7XYor_DI",
+      "title": "Italy v Brazil | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-07T17:09:00+00:00",
+      "url": "https://www.youtube.com/watch?v=JGb7XYor_DI"
+    },
+    {
+      "video_id": "KhV0NBcX3jw",
+      "title": "Barcelona vs Manchester City ⚔️ | Classic Highlights",
+      "channel_id": "UCyGa1YEx9ST66rYrJTGIKOw",
+      "channel": "UEFA",
+      "published_at": "2026-12-07T17:00:15+00:00",
+      "url": "https://www.youtube.com/watch?v=KhV0NBcX3jw"
+    },
+    {
+      "video_id": "Ve_il6XJfd4",
+      "title": "Japan v France | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-07T15:31:02+00:00",
+      "url": "https://www.youtube.com/watch?v=Ve_il6XJfd4"
+    },
     {
       "video_id": "qCoJrobDrjk",
       "title": "Portugal Fail To Capitalise As Colombia Clinch Top Spot In Group K | 2026 World Cup Highlights",
@@ -26,52 +74,12 @@
       "url": "https://www.youtube.com/watch?v=YFMe6D7IuKY"
     },
     {
-      "video_id": "1cYzpBJIACA",
-      "title": "KINGS at NUGGETS | FULL GAME HIGHLIGHTS | December 6, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-07T04:36:43+00:00",
-      "url": "https://www.youtube.com/watch?v=1cYzpBJIACA"
-    },
-    {
-      "video_id": "wSxeehGIQNQ",
-      "title": "LAKERS at THUNDER | FULL GAME HIGHLIGHTS | December 6, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-07T03:01:53+00:00",
-      "url": "https://www.youtube.com/watch?v=wSxeehGIQNQ"
-    },
-    {
-      "video_id": "tLZRkWccOa4",
-      "title": "CLIPPERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 6, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-07T02:56:45+00:00",
-      "url": "https://www.youtube.com/watch?v=tLZRkWccOa4"
-    },
-    {
       "video_id": "27VEGhLdpiI",
       "title": "GOALS & HIGHLIGHTS | Egypt v IR Iran | 2026 World Cup",
       "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
       "channel": "FIFA",
       "published_at": "2026-12-07T02:30:32+00:00",
       "url": "https://www.youtube.com/watch?v=27VEGhLdpiI"
-    },
-    {
-      "video_id": "QstK_4blFbs",
-      "title": "WIZARDS at KNICKS | FULL GAME HIGHLIGHTS | December 6, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-07T02:01:29+00:00",
-      "url": "https://www.youtube.com/watch?v=QstK_4blFbs"
-    },
-    {
-      "video_id": "Ap_XjK9DX3A",
-      "title": "MAGIC at CAVALIERS | FULL GAME HIGHLIGHTS | December 6, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-07T01:59:03+00:00",
-      "url": "https://www.youtube.com/watch?v=Ap_XjK9DX3A"
     },
     {
       "video_id": "GvD_OPllz8s",
@@ -96,30 +104,6 @@
       "channel": "SPOTV",
       "published_at": "2026-12-06T05:00:14+00:00",
       "url": "https://www.youtube.com/watch?v=VC-hC9w0Jcs"
-    },
-    {
-      "video_id": "CJFLKvi3Aqc",
-      "title": "Austria Complete Classy Win v Jordan | 2026 World Cup Highlights",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-06T01:30:14+00:00",
-      "url": "https://www.youtube.com/watch?v=CJFLKvi3Aqc"
-    },
-    {
-      "video_id": "4eizAH3J9Cc",
-      "title": "Papua New Guinea v Ghana Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-05T21:57:06+00:00",
-      "url": "https://www.youtube.com/watch?v=4eizAH3J9Cc"
-    },
-    {
-      "video_id": "5Bky6APZqbw",
-      "title": "South Africa vs Uzbekistan Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-05T21:43:58+00:00",
-      "url": "https://www.youtube.com/watch?v=5Bky6APZqbw"
     },
     {
       "video_id": "vTCPYr5Tu5k",
