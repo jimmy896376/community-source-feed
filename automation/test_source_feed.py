@@ -144,5 +144,45 @@ class SourceFeedTests(unittest.TestCase):
             finally:
                 os.chdir(old)
 
+    def test_stale_late_promoted_post_and_controversial_topics_are_skipped(self):
+        normal = io.BytesIO()
+        Image.new("RGB", (800, 600), "green").save(normal, format="PNG")
+        source = "https://m.humoruniv.com/board/read.html?table=pds&number=1436362"
+        # Old article written a month ago, promoted to pds today: earliest header timestamp must reject it.
+        now_kst = datetime.now(source_feed.KST)
+        old_stamp = (now_kst - source_feed.timedelta(days=27)).strftime("%Y-%m-%d %H:%M:%S")
+        today_stamp = now_kst.strftime("%Y-%m-%d %H:%M:%S")
+        stale_html = (
+            f'<div class="info"><span>작성 {old_stamp}</span><span>웃자 {today_stamp}</span></div>'
+            '<h2><a>재미있는 일상 사진</a></h2>'
+            '<div id="wrap_copy"><p>오늘 산책 사진</p><img src="https://down.humoruniv.com/a.png"></div>'
+        ).encode()
+        self.assertIsNone(source_feed.article(stale_html, source, Mock(return_value=normal.getvalue())))
+
+        fresh_stamp = (now_kst - source_feed.timedelta(hours=5)).strftime("%Y-%m-%d %H:%M:%S")
+        fresh_html = (
+            f'<div class="info"><span>작성 {fresh_stamp}</span></div>'
+            '<h2><a>재미있는 일상 사진</a></h2>'
+            '<div id="wrap_copy"><p>오늘 산책 사진</p><img src="https://down.humoruniv.com/a.png"></div>'
+        ).encode()
+        fresh_item = source_feed.article(fresh_html, source, Mock(return_value=normal.getvalue()))
+        self.assertIsNotNone(fresh_item)
+        self.assertIn("published_at", fresh_item)
+
+        bj_html = (
+            f'<div class="info"><span>작성 {fresh_stamp}</span></div>'
+            '<h2><a>부천bj들 리트냥이 추격전 시작 ㄷㄷ</a></h2>'
+            '<div id="wrap_copy"><p>렉카들 움직임</p><img src="https://down.humoruniv.com/a.png"></div>'
+        ).encode()
+        self.assertIsNone(source_feed.article(bj_html, source, Mock(return_value=normal.getvalue())))
+
+        # Normal English word containing 'bj' like 'object' must not be blocked.
+        ok_en_html = (
+            f'<div class="info"><span>작성 {fresh_stamp}</span></div>'
+            '<h2><a>Object 신기한 착시 사진</a></h2>'
+            '<div id="wrap_copy"><p>재밌네요</p><img src="https://down.humoruniv.com/a.png"></div>'
+        ).encode()
+        self.assertIsNotNone(source_feed.article(ok_en_html, source, Mock(return_value=normal.getvalue())))
+
 if __name__ == "__main__":
     unittest.main()

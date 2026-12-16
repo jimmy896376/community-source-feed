@@ -7,7 +7,7 @@ import ipaddress
 import json
 import re
 import socket
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urljoin, urlsplit
 
@@ -26,6 +26,98 @@ EXCLUDED_ARTWORK = ((0x0F3C18D1C336930F, 0.68, 0.73),
                     (0xD8C190C1C5D57A12, 1.44, 1.50),
                     (0x9C868C84C6D6C7EE, 0.75, 0.80),
                     (0x594D1D4E2E5D4F6C, 1.74, 1.82))
+
+MAX_ARTICLE_AGE_HOURS = 72
+KST = timezone(timedelta(hours=9))
+CONTROVERSIAL_TOPIC_RE = re.compile(
+    r"사이버\s*렉카|(?<![가-힣])렉카(?:들|질|충|유튜버|방송)?(?=$|[\s,.?!~은는이가을를도만])"
+    r"|(?<![A-Za-z])bj(?![A-Za-z])"
+    r"|엑셀\s*방송|리트냥이|세무냥이|분신\s*시도",
+    re.I,
+)
+_DATETIME_RE = re.compile(r"\b(20\d{2})[-./](\d{1,2})[-./](\d{1,2})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?\b")
+_DATE_ONLY_RE = re.compile(r"\b(20\d{2})[-./](\d{1,2})[-./](\d{1,2})\b")
+
+
+def _parse_iso_datetime(value):
+    text = str(value or "").strip()
+    if not text:
+        return None
+    try:
+        dt = datetime.fromisoformat(text.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return dt if dt.tzinfo else dt.replace(tzinfo=KST)
+
+
+def extract_published_at(soup, body, now=None):
+    """Extract the earliest plausible article creation timestamp from page header metadata."""
+    now_utc = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    min_allowed = datetime(2020, 1, 1, tzinfo=timezone.utc)
+    max_allowed = now_utc + timedelta(hours=12)
+    found_with_time = []
+    found_date_only = []
+
+    for selector in ('meta[property="article:published_time"]', 'meta[name="date"]',
+                     'meta[itemprop="datePublished"]', 'time[datetime]'):
+        for tag in soup.select(selector):
+            if body is not None and body in tag.parents:
+                continue
+            dt = _parse_iso_datetime(tag.get("content") or tag.get("datetime"))
+            if dt and min_allowed <= dt.astimezone(timezone.utc) <= max_allowed:
+                found_with_time.append(dt.astimezone(timezone.utc))
+
+    header_chunks = []
+    for node in soup.find_all(string=True):
+        if body is not None and (node is body or body in node.parents):
+            continue
+        if any(getattr(p, "name", None) in ("script", "style", "noscript") for p in node.parents):
+            continue
+        if any(
+            any(tok in ((p.get("id") or "") + " " + " ".join(p.get("class") or [])).lower()
+                for tok in ("comment", "reply", "cmt", "footer", "list_"))
+            for p in node.parents if hasattr(p, "get")
+        ):
+            continue
+        text = str(node).strip()
+        if text:
+            header_chunks.append(text)
+    header_text = " ".join(header_chunks)
+
+    for m in _DATETIME_RE.finditer(header_text):
+        try:
+            dt = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)),
+                          int(m.group(4)), int(m.group(5)), int(m.group(6) or 0), tzinfo=KST).astimezone(timezone.utc)
+        except ValueError:
+            continue
+        if min_allowed <= dt <= max_allowed:
+            found_with_time.append(dt)
+
+    if found_with_time:
+        # Humoruniv shows both original write time and later pds promotion time; pick earliest.
+        return min(found_with_time)
+
+    for m in _DATE_ONLY_RE.finditer(header_text):
+        try:
+            dt = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)),
+                          23, 59, 59, tzinfo=KST).astimezone(timezone.utc)
+        except ValueError:
+            continue
+        if min_allowed <= dt <= max_allowed:
+            found_date_only.append(dt)
+    return min(found_date_only) if found_date_only else None
+
+
+def is_stale_article(published_at, now=None, max_age_hours=MAX_ARTICLE_AGE_HOURS):
+    if published_at is None:
+        return False
+    if isinstance(published_at, str):
+        published_at = _parse_iso_datetime(published_at)
+        if published_at is None:
+            return False
+    now_utc = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    return (now_utc - published_at.astimezone(timezone.utc)).total_seconds() > max_age_hours * 3600
+
 
 class ActionRequired(Exception):
     pass
@@ -186,9 +278,14 @@ def article(raw, url, download=None):
         title, body = soup.select_one(".viewSubjectDiv"), soup.select_one(".viewContent")
     if title is None or body is None or body.select_one("video, iframe, audio, object, embed, canvas, svg"):
         return None
+    published_at = extract_published_at(soup, body)
+    if is_stale_article(published_at):
+        return None
+    full_text = title.get_text(" ", strip=True) + " " + body.get_text(" ", strip=True)
+    if CONTROVERSIAL_TOPIC_RE.search(full_text):
+        return None
     if sid.startswith(("hu:", "dd:")):
-        audience = title.get_text(" ", strip=True) + " " + body.get_text(" ", strip=True)
-        if re.search(r"웃대|웃긴대학|개드립|개붕이?|붐업|여러분|(?<![가-힣])님들|회원님들?|(?:여기|이곳)\s*(?:계신\s*)?분들|(?:먹을|받을|가져갈|필요한|원하는)\s*사람|(?:살면|살면\s*더)\s*우대|(?:해주셈|해줘요|해주실|인증샷\s*받을)", audience):
+        if re.search(r"웃대|웃긴대학|개드립|개붕이?|붐업|여러분|(?<![가-힣])님들|회원님들?|(?:여기|이곳)\s*(?:계신\s*)?분들|(?:먹을|받을|가져갈|필요한|원하는)\s*사람|(?:살면|살면\s*더)\s*우대|(?:해주셈|해줘요|해주실|인증샷\s*받을)", full_text):
             return None
     for node in body.select("script, style, .member_plate, .member-info, .profile, .avatar, .sign, .author"):
         node.decompose()
@@ -276,7 +373,10 @@ def article(raw, url, download=None):
         return None
     if len(body.get_text(" ", strip=True)) < 30 and not images:
         return None
-    return {"title": title.get_text(" ", strip=True), "body": body.decode_contents(), "images": images}
+    result = {"title": title.get_text(" ", strip=True), "body": body.decode_contents(), "images": images}
+    if published_at is not None:
+        result["published_at"] = published_at.isoformat()
+    return result
 
 class SourceReader:
     """Anonymous source browser. Admin authentication is never injected into this context."""
