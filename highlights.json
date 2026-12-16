@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-16T05:42:20.371525+00:00",
+  "generated_at": "2026-12-16T16:20:41.538767+00:00",
   "videos": [
+    {
+      "video_id": "0GpJUjxA6EI",
+      "title": "France Flip The Script On Senegal | 2026 World Cup Highlights",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-16T12:30:27+00:00",
+      "url": "https://www.youtube.com/watch?v=0GpJUjxA6EI"
+    },
+    {
+      "video_id": "pUZyUhQgXNI",
+      "title": "NUGGETS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 15, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-16T07:19:21+00:00",
+      "url": "https://www.youtube.com/watch?v=pUZyUhQgXNI"
+    },
     {
       "video_id": "vRX9vIsr50w",
       "title": "SPURS at CAVALIERS | FULL GAME HIGHLIGHTS | December 15, 2026",
@@ -8,14 +24,6 @@
       "channel": "NBA",
       "published_at": "2026-12-16T04:15:04+00:00",
       "url": "https://www.youtube.com/watch?v=vRX9vIsr50w"
-    },
-    {
-      "video_id": "iWKjyMwAQvk",
-      "title": "[코파 델 레이] 레알 사라고사 vs 바르셀로나 2분 하이라이트",
-      "channel_id": "UCnBht7BrOx-A328KFXgysqQ",
-      "channel": "쿠팡플레이 스포츠",
-      "published_at": "2026-12-15T23:37:52+00:00",
-      "url": "https://www.youtube.com/watch?v=iWKjyMwAQvk"
     },
     {
       "video_id": "Cn_77SOtSZI",
@@ -58,12 +66,36 @@
       "url": "https://www.youtube.com/watch?v=tsuoeIZC7aE"
     },
     {
-      "video_id": "keWLskkL_CY",
-      "title": "Down To The Wire! | Australia v Egypt Goes To Penalties | 2026 World Cup Highlights",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-14T08:30:39+00:00",
-      "url": "https://www.youtube.com/watch?v=keWLskkL_CY"
+      "video_id": "VqcaR2HJXYE",
+      "title": "[26/27 세리에A] 15R 인터 밀란 vs 토리노 3분 하이라이트｜SPOTV FOOTBALL",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-14T05:00:35+00:00",
+      "url": "https://www.youtube.com/watch?v=VqcaR2HJXYE"
+    },
+    {
+      "video_id": "9I7Pg_n046Q",
+      "title": "[여자프로농구] 삼성생명 vs KB 스타즈ㅣ5분 하이라이트 (12.11)",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-11T12:41:47+00:00",
+      "url": "https://www.youtube.com/watch?v=9I7Pg_n046Q"
+    },
+    {
+      "video_id": "3U9EM7ewB88",
+      "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | 佐藤輝明ハイライト",
+      "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
+      "channel": "MLB",
+      "published_at": "2026-11-28T05:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=3U9EM7ewB88"
+    },
+    {
+      "video_id": "yOL4auO8M1s",
+      "title": "Tarik Skubal's MLB career highlights! (Mets signed 2x Cy Young winner to 9-year deal)",
+      "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
+      "channel": "MLB",
+      "published_at": "2026-11-26T01:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=yOL4auO8M1s"
     }
   ]
 }
