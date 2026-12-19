@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:37:32.118259+00:00",
+  "generated_at": "2026-12-19T20:32:21.192756+00:00",
   "posts": [
     {
       "source_id": "dd:740447761",
@@ -46,6 +46,64 @@
         {
           "digest": "e8d5bb4b068607055030ba5b0cf9827b442fe443a370e48d6d9ae52aa318c258",
           "source_url": "https://www.dogdrip.net/dvs/d/26/08/01/3866b514ebd216763b0b529ad0e8452d.jpg",
+          "mime": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "source_id": "dd:740422737",
+      "source_url": "https://www.dogdrip.net/dogdrip/740422737",
+      "title": "35세에 직장암으로 떠난 아내를 기억하며",
+      "body": "<p><img alt=\"01.jpg\" src=\"asset:4b3dcf62d1e0c6cd9ce91fd27248a0ace866042dbf268a59ad4bcd8524e43ed5\"/></p>\n<p><img alt=\"02.jpg\" src=\"asset:c2b74fd789e897d5d374391f6d97325029cc427922663ec95a09443d848c24ea\"/></p>\n<p><img alt=\"03.jpg\" src=\"asset:1ed6e2ccaa75a114c0f97d4f921021898f066293decc37fa0422102ab803f9a8\"/></p>\n<p><img alt=\"04.jpg\" src=\"asset:c96a184964d3e35759ababd21e0ece1d388f781b6568951428ada1cdd58ff9bf\"/></p>\n<p><img alt=\"05.jpg\" src=\"asset:156ad0adcb8d8514797b304d93586c2e49ef3bffd36cdc85fe3d94f01549efa5\"/></p>\n<p><img alt=\"06.jpg\" src=\"asset:b2440a1aa9ecca7acac654bad43d5226eb35e0aa1cac45f7f5049200df1f041e\"/></p>\n<p><img alt=\"07.jpg\" src=\"asset:4f618b7bca612f37d2d6393ad5f1abf5c303736396557dcbf53aaadd68acdaf3\"/></p>\n<p><img alt=\"08.jpg\" src=\"asset:ba7db7f4a700728c3cdb0c4f6cd64b4e8b620f821da0be26c338acf9a7eeca87\"/></p>\n<p><img alt=\"09.jpg\" src=\"asset:1a8e27ffb9ac44d8050c9709d2f502d2c18c255a29cf5856850815a95ef095e5\"/></p>\n<p><img alt=\"10.jpg\" src=\"asset:02d9b27d684f82a2e45122b485864f5867e337c9808a6740237c0f90f84bc57f\"/></p>\n<p> </p>\n<p> </p>\n<p>난 어머니가 암으로 돌아가셨는데, 상황이 너무 똑같아서 글을 읽는 내내 눈물이 나더라...</p>",
+      "images": [
+        {
+          "digest": "4b3dcf62d1e0c6cd9ce91fd27248a0ace866042dbf268a59ad4bcd8524e43ed5",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/b761c8cf18254c2ce49f27de4d5edef6.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "c2b74fd789e897d5d374391f6d97325029cc427922663ec95a09443d848c24ea",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/825e32f6a1516ae282c8d780194eb569.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "1ed6e2ccaa75a114c0f97d4f921021898f066293decc37fa0422102ab803f9a8",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/db988111493132affb50a9b150a7dfa6.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "c96a184964d3e35759ababd21e0ece1d388f781b6568951428ada1cdd58ff9bf",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/563b14fb474f7a3b76238fa995bda525.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "156ad0adcb8d8514797b304d93586c2e49ef3bffd36cdc85fe3d94f01549efa5",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/b43fb334198213917b3d2292d14a84ce.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "b2440a1aa9ecca7acac654bad43d5226eb35e0aa1cac45f7f5049200df1f041e",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/37d9bab9821ec390a76e353d689ca17d.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "4f618b7bca612f37d2d6393ad5f1abf5c303736396557dcbf53aaadd68acdaf3",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/920b5c5e1883900561bb762840a59a9d.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "ba7db7f4a700728c3cdb0c4f6cd64b4e8b620f821da0be26c338acf9a7eeca87",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/aedcbbf766efab1769c4076e712fa530.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "1a8e27ffb9ac44d8050c9709d2f502d2c18c255a29cf5856850815a95ef095e5",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/e85c634355362c6345a4f677f177586e.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "02d9b27d684f82a2e45122b485864f5867e337c9808a6740237c0f90f84bc57f",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/b5a0bfc3d6a331e3003832b3d982f0a1.jpg",
           "mime": "image/jpeg"
         }
       ]
@@ -314,45 +372,6 @@
       ]
     },
     {
-      "source_id": "dd:740367900",
-      "source_url": "https://www.dogdrip.net/dogdrip/740367900",
-      "title": "일본인의 꼬추 케이스",
-      "body": "<p><img alt=\"image.png\" src=\"asset:7796ec3176e9b806d4ce500ce59b5a288df0aa46eb6556f98f6bb4ee90cadeb6\"/></p>",
-      "images": [
-        {
-          "digest": "7796ec3176e9b806d4ce500ce59b5a288df0aa46eb6556f98f6bb4ee90cadeb6",
-          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/a6f82dd4798f3db0edf8e94df53b7ace.png",
-          "mime": "image/png"
-        }
-      ]
-    },
-    {
-      "source_id": "dd:740367243",
-      "source_url": "https://www.dogdrip.net/dogdrip/740367243",
-      "title": "재키량 죽인 흑인 삼합회가 찾아다닌다는 소문",
-      "body": "<p><img alt=\"IMG_20261219_011651_811.jpeg\" src=\"asset:1ef699ce8adcb798a753fd2b6dcdd8005ff002e0395f6f8ea8c105caa158fea2\"/></p>\n<p> </p>\n<p>흑인판사가 풀어줬는데 삼합회가 찾아다닌다는 소문이 ㄷㄷ</p>",
-      "images": [
-        {
-          "digest": "1ef699ce8adcb798a753fd2b6dcdd8005ff002e0395f6f8ea8c105caa158fea2",
-          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/0af9ed127fb63823b534d8aecdcc10c4.jpeg",
-          "mime": "image/jpeg"
-        }
-      ]
-    },
-    {
-      "source_id": "dd:740365796",
-      "source_url": "https://www.dogdrip.net/dogdrip/740365796",
-      "title": "미국에서 루이지 만지오네 판결결과에 놀란 이유",
-      "body": "<p><img alt=\"1a28c3bb4c0563bed.webp\" src=\"asset:b9ef161de372b69792880daa100fc46abc285fbab4cd711234ba72a4c0ecccf3\"/></p>\n<p>명백한 계획살인</p>\n<div> </div>\n<div>+혐의를 전부 인정한 의뢰인</div>\n<div> </div>\n<div>+저새끼 죽이라고 뒤에서 보내지는 사형 압박(예:트럼프)</div>\n<div> </div>\n<div> </div>\n<div> </div>\n<div>이걸 다 견뎌내고 살인 평균형량 35년을 어케 받아낸 거냐고 놀라워함</div>",
-      "images": [
-        {
-          "digest": "b9ef161de372b69792880daa100fc46abc285fbab4cd711234ba72a4c0ecccf3",
-          "source_url": "https://www.dogdrip.net/dvs/d/26/12/19/52b2a1946f35b33a97feb7de63963531.webp",
-          "mime": "image/webp"
-        }
-      ]
-    },
-    {
       "source_id": "hu:1436792",
       "source_url": "https://m.humoruniv.com/board/read.html?table=pds&page=0&number=1436792&from=best",
       "title": "되팔이들에게 개빡친 윤남노 쉐프",
@@ -410,40 +429,6 @@
       "published_at": "2026-12-18T23:30:05+00:00"
     },
     {
-      "source_id": "hu:1436874",
-      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436874",
-      "title": "ㅇㅎ) 일본의 보추물 웹툰 만화 작가",
-      "body": "\n<p>\n\n</p><div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:56617988b25a65fb80adf0b9ec8775ff296f232e676ec01dae93cb72f22096dc\"/></div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:138e3e229cccd4a13ab70ac02423242665e4ec0bbf3d9de12bd030f2e8a29930\"/></div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:972eccf6cc708b0861e456c4d8e05958cefb8d5ccd5c9f637d4d2c419579e56f\"/></div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:1651d4593a3f6e55e507f365ea8ba8f34205fb1773b3c305f868fe9c7e5cb8cc\"/></div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:40714d7b358cdf72a0dc52b98982b524c9bcae38b0598f0bff5f667c0b132e02\"/></div><div><br/></div><div><div>본인이 직접 여장 보추 코스프레하고</div><div>그걸 모델로 삼아서 섹스 만화를 그림</div></div>\n</div>\n<p></p>\n",
-      "images": [
-        {
-          "digest": "56617988b25a65fb80adf0b9ec8775ff296f232e676ec01dae93cb72f22096dc",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s59a766001_3d2aa36b2323f8799db63c750326df61bee7f612.png",
-          "mime": "image/png"
-        },
-        {
-          "digest": "138e3e229cccd4a13ab70ac02423242665e4ec0bbf3d9de12bd030f2e8a29930",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s59a766002_ab03a0dffcd1208455906872ecfa96834a1fdfa5.webp",
-          "mime": "image/webp"
-        },
-        {
-          "digest": "972eccf6cc708b0861e456c4d8e05958cefb8d5ccd5c9f637d4d2c419579e56f",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s59a766003_2f38385918b026204f0b1ac5f91553bd61e658d8.webp",
-          "mime": "image/webp"
-        },
-        {
-          "digest": "1651d4593a3f6e55e507f365ea8ba8f34205fb1773b3c305f868fe9c7e5cb8cc",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s59a766004_e13a3d05c924ac1ccc68925d1fc92d51e27aa4d3.webp",
-          "mime": "image/webp"
-        },
-        {
-          "digest": "40714d7b358cdf72a0dc52b98982b524c9bcae38b0598f0bff5f667c0b132e02",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s59a766005_75038bfbec9dde8e1a41e79a744cd93389165202.webp",
-          "mime": "image/webp"
-        }
-      ],
-      "published_at": "2026-12-19T03:06:34+00:00"
-    },
-    {
       "source_id": "hu:1436881",
       "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436881",
       "title": "남자 이상형 별로 바라는거 없다는30대 여자",
@@ -461,49 +446,6 @@
         }
       ],
       "published_at": "2026-12-19T07:06:56+00:00"
-    },
-    {
-      "source_id": "hu:1436870",
-      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436870",
-      "title": "헤어졌다",
-      "body": "\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:69f4a993781289970635a395a7f4ac59148283ed355f44ba69b68efe62633de1\"/>\n</div>\n</div>\n</div>\n<p>\n\n\t크리스마스 일주일 앞두고 하..... <br/>\n니넨 연애하지마라\n\n</p>\n",
-      "images": [
-        {
-          "digest": "69f4a993781289970635a395a7f4ac59148283ed355f44ba69b68efe62633de1",
-          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_w60e7d4001_9c8a2c8f691d2e91d3da7148b10445222b8be0d5.jpg",
-          "mime": "image/jpeg"
-        }
-      ],
-      "published_at": "2026-12-19T02:51:09+00:00"
-    },
-    {
-      "source_id": "hu:1436872",
-      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436872",
-      "title": "과메기 대신 꽈배기 vs. 꽈배기 대신 과메기 사온 집.jpg",
-      "body": "\n<p>\n\n</p><div>\n<div>\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:eb4dcf1c213d1e3cb0e5a8b9b9b42ecfdcb17660c43bc2b3492839bdc66bd03b\"/>\n</div>\n</div>\n</div></div><div><br/></div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:c49af8c95f667c7c98f670fc8b6b0bdbb566f1bba4833ddfedf83fe4369655c8\"/></div><div><br/></div>\n<div><br/></div>\n<div>\n<div>\n<div>\n<div>\n\n<img alt=\"\" src=\"asset:e2088e380b8a17e695934c1db7c56de1d35d4f981e533853c833859a6d69cbf2\"/>\n</div>\n</div>\n</div></div>\n<div>\n<div>\n<div>\n<div>\n\n<img alt=\"\" src=\"asset:406aaf07b4e9b6f80a8184f1835433e41c895fba315f0edc4c5931d949d5fcaa\"/>\n</div>\n</div>\n</div></div><div><br/></div></div>\n<p></p>\n",
-      "images": [
-        {
-          "digest": "eb4dcf1c213d1e3cb0e5a8b9b9b42ecfdcb17660c43bc2b3492839bdc66bd03b",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s9d052d001_4a8c2ea8bea4017600297044e61bb1939b1746a1.jpg",
-          "mime": "image/jpeg"
-        },
-        {
-          "digest": "c49af8c95f667c7c98f670fc8b6b0bdbb566f1bba4833ddfedf83fe4369655c8",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s9d052d002_cbfc79171db7d1924bf9c51152c60ec2bfcae619.webp",
-          "mime": "image/webp"
-        },
-        {
-          "digest": "e2088e380b8a17e695934c1db7c56de1d35d4f981e533853c833859a6d69cbf2",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s9d052d001_8fe81f185c5b2669cd86de38a9798047abb5decf.jpg",
-          "mime": "image/jpeg"
-        },
-        {
-          "digest": "406aaf07b4e9b6f80a8184f1835433e41c895fba315f0edc4c5931d949d5fcaa",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s9d052d002_0df9f65cb1c2fa2a1f1aaae78c0635258728c3b7.jpg",
-          "mime": "image/jpeg"
-        }
-      ],
-      "published_at": "2026-12-18T23:26:29+00:00"
     },
     {
       "source_id": "hu:1436885",
@@ -530,18 +472,18 @@
       "published_at": "2026-12-18T19:25:05+00:00"
     },
     {
-      "source_id": "hu:1436886",
-      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436886",
-      "title": "고장난 차를 도와줘야 하는 이유",
-      "body": "\n<div>\n<img alt=\"\" src=\"asset:bd6a9e7d0facdf658c64832b5468e7971db1f5b41e747fe994fdc48203a33020\"/>\n</div>\n<p>\n\n\tㆍ\n\n</p>\n",
+      "source_id": "hu:1436890",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436890",
+      "title": "남편 차에서 나온 물건을 보고 아내가 이혼하자 했다",
+      "body": "\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:3020805f38cdc70ab8e4145594aad58d4b7a76193e9a1c48c4d66897cff86c47\"/>\n</div>\n</div>\n</div>\n<p>\n\n</p><div>.</div>\n<p></p>\n",
       "images": [
         {
-          "digest": "bd6a9e7d0facdf658c64832b5468e7971db1f5b41e747fe994fdc48203a33020",
-          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_w7c148c001_07616c2b7ab28168749d76bd39f84ec5db3dd1fb.gif",
-          "mime": "image/gif"
+          "digest": "3020805f38cdc70ab8e4145594aad58d4b7a76193e9a1c48c4d66897cff86c47",
+          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_w6e195b001_8ff1f42b26fbc7bcf3ed2cd90a785c87ea70a2a9.webp",
+          "mime": "image/webp"
         }
       ],
-      "published_at": "2026-12-18T22:55:52+00:00"
+      "published_at": "2026-12-19T01:45:41+00:00"
     },
     {
       "source_id": "hu:1436887",
@@ -568,18 +510,60 @@
       "published_at": "2026-12-19T15:27:07+00:00"
     },
     {
-      "source_id": "hu:1436890",
-      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436890",
-      "title": "남편 차에서 나온 물건을 보고 아내가 이혼하자 했다",
-      "body": "\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:3020805f38cdc70ab8e4145594aad58d4b7a76193e9a1c48c4d66897cff86c47\"/>\n</div>\n</div>\n</div>\n<p>\n\n</p><div>.</div>\n<p></p>\n",
+      "source_id": "hu:1436886",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436886",
+      "title": "고장난 차를 도와줘야 하는 이유",
+      "body": "\n<div>\n<img alt=\"\" src=\"asset:bd6a9e7d0facdf658c64832b5468e7971db1f5b41e747fe994fdc48203a33020\"/>\n</div>\n<p>\n\n\tㆍ\n\n</p>\n",
       "images": [
         {
-          "digest": "3020805f38cdc70ab8e4145594aad58d4b7a76193e9a1c48c4d66897cff86c47",
-          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_w6e195b001_8ff1f42b26fbc7bcf3ed2cd90a785c87ea70a2a9.webp",
+          "digest": "bd6a9e7d0facdf658c64832b5468e7971db1f5b41e747fe994fdc48203a33020",
+          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_w7c148c001_07616c2b7ab28168749d76bd39f84ec5db3dd1fb.gif",
+          "mime": "image/gif"
+        }
+      ],
+      "published_at": "2026-12-18T22:55:52+00:00"
+    },
+    {
+      "source_id": "hu:1436894",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436894",
+      "title": "연애가 원래 ㅅㅅ만 하는거야?",
+      "body": "\n<p>\n\n</p><div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:41701870197f7b0008f191cd3a87f58775c6f8b4ae6960ef1dbfeddae01fa471\"/></div><div><br/></div><div><br/></div></div>\n<p></p>\n",
+      "images": [
+        {
+          "digest": "41701870197f7b0008f191cd3a87f58775c6f8b4ae6960ef1dbfeddae01fa471",
+          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s7a1358001_1c91398e874e6ac583b81cdb8a3da5dac1ec7f99.webp",
           "mime": "image/webp"
         }
       ],
-      "published_at": "2026-12-19T01:45:41+00:00"
+      "published_at": "2026-12-19T07:47:06+00:00"
+    },
+    {
+      "source_id": "hu:1436892",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436892",
+      "title": "결국 홈플러스는 이대로 끝나는 건가",
+      "body": "\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:4661b68f49d52ff96240c23faf4f198b068aedd1bcd63866e4f4980331d05adc\"/>\n</div>\n</div>\n</div>\n<p>\n<br/>\n살아나나 싶더니<br/>\n안타깝고만<br/>\n<br/>\n주차장 텅텅 비었네\n\n</p>\n",
+      "images": [
+        {
+          "digest": "4661b68f49d52ff96240c23faf4f198b068aedd1bcd63866e4f4980331d05adc",
+          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_w3ef3f7001_3cfeda3acfb0955dfa810e05c9152f1d15e9ef02.jpg",
+          "mime": "image/jpeg"
+        }
+      ],
+      "published_at": "2026-12-19T11:11:13+00:00"
+    },
+    {
+      "source_id": "hu:1436896",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1436896",
+      "title": "AI 발달로 드러나는 현실",
+      "body": "\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:21810c8075ac7c778b10e83da8d4acfc7c2133ce2ae098a726e65defb9a7d595\"/>\n</div>\n</div>\n</div>\n<p>\n\n\t도구가 아무리 좋아도<br/>\n창의는 많은 내공이 있어야 가능하다는건가   \n\n</p>\n",
+      "images": [
+        {
+          "digest": "21810c8075ac7c778b10e83da8d4acfc7c2133ce2ae098a726e65defb9a7d595",
+          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_w2b2117001_84e52c46e879fabeed3fd40ed845ac943aa8363e.jpg",
+          "mime": "image/jpeg"
+        }
+      ],
+      "published_at": "2026-12-19T12:23:04+00:00"
     },
     {
       "source_id": "hu:1436866",
@@ -693,6 +677,49 @@
         }
       ],
       "published_at": "2026-12-18T13:35:19+00:00"
+    },
+    {
+      "source_id": "hu:1436865",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&pg=1&number=1436865",
+      "title": "고3 첫월급 타서 누나랑 단둘이 마트갔는데...",
+      "body": "\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:0f98ee6655beedc9067907c43783e79c0d70d83ce97835a27f453dea257116e6\"/>\n</div>\n</div>\n</div>\n<div>\n<div>\n<div>\n\n<img alt=\"\" src=\"asset:8157fcb4284e30f5e536c369750511f62152ef39fa880fa7b1d440972178b3e3\"/>\n</div>\n</div>\n</div>\n<div>\n<div>\n<div>\n\n<img alt=\"\" src=\"asset:95158dcd90d1441bf5665a097b1cf8c8962de01126e517c1c08e221111fcae1d\"/>\n</div>\n</div>\n</div>\n<div>\n<div>\n<div>\n\n<img alt=\"\" src=\"asset:ffc205d95931c94ad2e5679401d286baf2eca4b69443a8f6d72cb78907bfe560\"/>\n</div>\n</div>\n</div>\n<p>\n\n\t시발련아\n\n</p>\n",
+      "images": [
+        {
+          "digest": "0f98ee6655beedc9067907c43783e79c0d70d83ce97835a27f453dea257116e6",
+          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_wfb5000001_5687f54bdad899c2f658e761ea4651f2813aa086.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "8157fcb4284e30f5e536c369750511f62152ef39fa880fa7b1d440972178b3e3",
+          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_wfb5000002_b8083c07dc5e917f08da72befe81b5e38e4d31a1.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "95158dcd90d1441bf5665a097b1cf8c8962de01126e517c1c08e221111fcae1d",
+          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_wfb5000003_26c7a0115ccea62b125c5539927659dd3e13181f.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "ffc205d95931c94ad2e5679401d286baf2eca4b69443a8f6d72cb78907bfe560",
+          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_wfb5000004_9244a874fae0e0a6b63c94a1d251f2b1f34760d3.jpg",
+          "mime": "image/jpeg"
+        }
+      ],
+      "published_at": "2026-12-19T09:08:41+00:00"
+    },
+    {
+      "source_id": "hu:1436867",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&pg=1&number=1436867",
+      "title": "\"누나, 신작 제목이 '쓰레기 남친의 근황을 알아보니 남동생에게 개처럼 박히고 있었습니다' 면 읽을거야?\"",
+      "body": "\n<p>\n\n</p><div>\n<div>\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:9291211552ebea6e9b0849f7112e920e5469666d5aaecd258b5f45e46f15cb84\"/>\n</div>\n</div>\n</div></div><div><br/></div><div>오..</div></div>\n<p></p>\n",
+      "images": [
+        {
+          "digest": "9291211552ebea6e9b0849f7112e920e5469666d5aaecd258b5f45e46f15cb84",
+          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_sfb9d37001_7ab74a0e3028a4b6d2a16da846bb48328b602eb3.jpg",
+          "mime": "image/jpeg"
+        }
+      ],
+      "published_at": "2026-12-17T11:15:29+00:00"
     }
   ],
   "media_cached": true
