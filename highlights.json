@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-20T02:22:24.365646+00:00",
+  "generated_at": "2026-12-20T07:44:22.663895+00:00",
   "videos": [
+    {
+      "video_id": "y4OZoCILJLw",
+      "title": "[26/27 세리에A] 16R AC 밀란 vs 코모 3분 하이라이트｜SPOTV FOOTBALL",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-20T05:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=y4OZoCILJLw"
+    },
+    {
+      "video_id": "x_R6_wyIOGU",
+      "title": "[26/27 세리에A] 16R AS 로마 vs 유벤투스 3분 하이라이트｜SPOTV FOOTBALL",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-20T05:00:07+00:00",
+      "url": "https://www.youtube.com/watch?v=x_R6_wyIOGU"
+    },
     {
       "video_id": "7pjb91HCIe0",
       "title": "[라리가] 17R 바르셀로나 vs 레알 소시에다드 2분 하이라이트",
@@ -58,30 +74,6 @@
       "url": "https://www.youtube.com/watch?v=DvwGPHjTgmk"
     },
     {
-      "video_id": "V9hPkzZz8uY",
-      "title": "Haaland Keeps Norway's World Cup Dream Alive | Brazil v Norwayl | 2026 World Cup Highlights",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-17T17:00:01+00:00",
-      "url": "https://www.youtube.com/watch?v=V9hPkzZz8uY"
-    },
-    {
-      "video_id": "azH5iOfp_qE",
-      "title": "Ounahi's Double Helps Morocco Ease Past Canada | 2026 World Cup Highlights",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-16T21:30:23+00:00",
-      "url": "https://www.youtube.com/watch?v=azH5iOfp_qE"
-    },
-    {
-      "video_id": "0GpJUjxA6EI",
-      "title": "France Flip The Script On Senegal | 2026 World Cup Highlights",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-16T12:30:27+00:00",
-      "url": "https://www.youtube.com/watch?v=0GpJUjxA6EI"
-    },
-    {
       "video_id": "13kr6ODJrAM",
       "title": "[여자프로농구] BNK 썸 vs 삼성생명ㅣ5분 하이라이트 (12.14)",
       "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
@@ -96,22 +88,6 @@
       "channel": "SPOTV",
       "published_at": "2026-12-14T05:00:35+00:00",
       "url": "https://www.youtube.com/watch?v=VqcaR2HJXYE"
-    },
-    {
-      "video_id": "3U9EM7ewB88",
-      "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | 佐藤輝明ハイライト",
-      "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
-      "channel": "MLB",
-      "published_at": "2026-11-28T05:00:02+00:00",
-      "url": "https://www.youtube.com/watch?v=3U9EM7ewB88"
-    },
-    {
-      "video_id": "yOL4auO8M1s",
-      "title": "Tarik Skubal's MLB career highlights! (Mets signed 2x Cy Young winner to 9-year deal)",
-      "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
-      "channel": "MLB",
-      "published_at": "2026-11-26T01:00:34+00:00",
-      "url": "https://www.youtube.com/watch?v=yOL4auO8M1s"
     }
   ]
 }
