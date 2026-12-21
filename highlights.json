@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-12-21T04:40:51.110323+00:00",
+  "generated_at": "2026-12-21T08:47:16.630174+00:00",
   "videos": [
+    {
+      "video_id": "blIAM2hLU1o",
+      "title": "PACERS at CLIPPERS | FULL GAME HIGHLIGHTS | December 20, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-21T05:50:15+00:00",
+      "url": "https://www.youtube.com/watch?v=blIAM2hLU1o"
+    },
+    {
+      "video_id": "QIu0yeVk9Kg",
+      "title": "PISTONS at CELTICS | FULL GAME HIGHLIGHTS | December 20, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-21T03:58:18+00:00",
+      "url": "https://www.youtube.com/watch?v=QIu0yeVk9Kg"
+    },
+    {
+      "video_id": "dZDXqty6mD8",
+      "title": "WARRIORS at BUCKS | FULL GAME HIGHLIGHTS | December 20, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-21T03:46:51+00:00",
+      "url": "https://www.youtube.com/watch?v=dZDXqty6mD8"
+    },
+    {
+      "video_id": "uHfA4r4G8O8",
+      "title": "THUNDER at HAWKS | FULL GAME HIGHLIGHTS | December 20, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-21T03:19:46+00:00",
+      "url": "https://www.youtube.com/watch?v=uHfA4r4G8O8"
+    },
+    {
+      "video_id": "DEgEd0Gkr5w",
+      "title": "SPURS at PELICANS | FULL GAME HIGHLIGHTS | December 20, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-21T02:42:45+00:00",
+      "url": "https://www.youtube.com/watch?v=DEgEd0Gkr5w"
+    },
     {
       "video_id": "dWfqDNTc2hQ",
       "title": "JAZZ at CAVALIERS | FULL GAME HIGHLIGHTS | December 20, 2026",
@@ -16,30 +56,6 @@
       "channel": "NBA",
       "published_at": "2026-12-21T01:48:34+00:00",
       "url": "https://www.youtube.com/watch?v=ec771omkfUM"
-    },
-    {
-      "video_id": "Cc_jWzZAnJk",
-      "title": "SUNS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 20, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-20T23:39:55+00:00",
-      "url": "https://www.youtube.com/watch?v=Cc_jWzZAnJk"
-    },
-    {
-      "video_id": "BdfxUHGos1U",
-      "title": "ROCKETS at RAPTORS | FULL GAME HIGHLIGHTS | December 20, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-20T23:19:14+00:00",
-      "url": "https://www.youtube.com/watch?v=BdfxUHGos1U"
-    },
-    {
-      "video_id": "sWzJwL-A6aM",
-      "title": "[라리가] 17R 데포르티보 vs 레알 마드리드 ２분 하이라이트",
-      "channel_id": "UCnBht7BrOx-A328KFXgysqQ",
-      "channel": "쿠팡플레이 스포츠",
-      "published_at": "2026-12-20T22:40:52+00:00",
-      "url": "https://www.youtube.com/watch?v=sWzJwL-A6aM"
     },
     {
       "video_id": "jBX-KFxm6n4",
@@ -98,12 +114,36 @@
       "url": "https://www.youtube.com/watch?v=CNHDIkv5jtg"
     },
     {
+      "video_id": "DvwGPHjTgmk",
+      "title": "[여자프로농구] 삼성생명 vs 하나은행ㅣ5분 하이라이트 (12.18)",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-18T12:30:49+00:00",
+      "url": "https://www.youtube.com/watch?v=DvwGPHjTgmk"
+    },
+    {
       "video_id": "V9hPkzZz8uY",
       "title": "Haaland Keeps Norway's World Cup Dream Alive | Brazil v Norwayl | 2026 World Cup Highlights",
       "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
       "channel": "FIFA",
       "published_at": "2026-12-17T17:00:01+00:00",
       "url": "https://www.youtube.com/watch?v=V9hPkzZz8uY"
+    },
+    {
+      "video_id": "13kr6ODJrAM",
+      "title": "[여자프로농구] BNK 썸 vs 삼성생명ㅣ5분 하이라이트 (12.14)",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-14T12:52:39+00:00",
+      "url": "https://www.youtube.com/watch?v=13kr6ODJrAM"
+    },
+    {
+      "video_id": "VqcaR2HJXYE",
+      "title": "[26/27 세리에A] 15R 인터 밀란 vs 토리노 3분 하이라이트｜SPOTV FOOTBALL",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-14T05:00:35+00:00",
+      "url": "https://www.youtube.com/watch?v=VqcaR2HJXYE"
     },
     {
       "video_id": "3U9EM7ewB88",
