@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-24T01:53:17.774653+00:00",
+  "generated_at": "2026-12-24T05:27:17.849238+00:00",
   "videos": [
+    {
+      "video_id": "XtQ-JUkXO7U",
+      "title": "PACERS at SUNS | FULL GAME HIGHLIGHTS | December 23, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-24T04:51:04+00:00",
+      "url": "https://www.youtube.com/watch?v=XtQ-JUkXO7U"
+    },
+    {
+      "video_id": "R8FOn4j7ntE",
+      "title": "THUNDER at PELICANS | FULL GAME HIGHLIGHTS | December 23, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-24T04:05:17+00:00",
+      "url": "https://www.youtube.com/watch?v=R8FOn4j7ntE"
+    },
+    {
+      "video_id": "cwAeVortx4Y",
+      "title": "TRAIL BLAZERS at CELTICS | FULL GAME HIGHLIGHTS | December 23, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-24T03:40:15+00:00",
+      "url": "https://www.youtube.com/watch?v=cwAeVortx4Y"
+    },
+    {
+      "video_id": "G4hlUVIUKrg",
+      "title": "ROCKETS at 76ERS | FULL GAME HIGHLIGHTS | December 23, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-24T03:30:20+00:00",
+      "url": "https://www.youtube.com/watch?v=G4hlUVIUKrg"
+    },
     {
       "video_id": "6zGgxj2NVmg",
       "title": "Martinelli In The Last Minute! | Brazil v Japan | 2026 World Cup Highlights",
@@ -16,30 +48,6 @@
       "channel": "FIFA",
       "published_at": "2026-12-23T10:30:10+00:00",
       "url": "https://www.youtube.com/watch?v=1LR8Sx_cW84"
-    },
-    {
-      "video_id": "ibcnQzGi3fQ",
-      "title": "EXTENDED: MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-23T07:50:18+00:00",
-      "url": "https://www.youtube.com/watch?v=ibcnQzGi3fQ"
-    },
-    {
-      "video_id": "LtWkCuNb1U4",
-      "title": "EXTENDED: PISTONS at THUNDER | FULL GAME HIGHLIGHTS | December 22, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-23T06:33:49+00:00",
-      "url": "https://www.youtube.com/watch?v=LtWkCuNb1U4"
-    },
-    {
-      "video_id": "73exliMSYmA",
-      "title": "MAVERICKS at WARRIORS | FULL GAME HIGHLIGHTS | December 22, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-23T06:14:38+00:00",
-      "url": "https://www.youtube.com/watch?v=73exliMSYmA"
     },
     {
       "video_id": "kO0mc5KBnT8",
@@ -64,14 +72,6 @@
       "channel": "FIFA",
       "published_at": "2026-12-22T10:30:34+00:00",
       "url": "https://www.youtube.com/watch?v=dxslTeVpms8"
-    },
-    {
-      "video_id": "jBX-KFxm6n4",
-      "title": "Switzerland Stay Calm v Colombia And Win On Penalties | 2026 World Cup Highlights",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-20T21:30:18+00:00",
-      "url": "https://www.youtube.com/watch?v=jBX-KFxm6n4"
     },
     {
       "video_id": "6UbiOg5bCWQ",
@@ -104,22 +104,6 @@
       "channel": "SPOTV",
       "published_at": "2026-12-18T12:30:49+00:00",
       "url": "https://www.youtube.com/watch?v=DvwGPHjTgmk"
-    },
-    {
-      "video_id": "3U9EM7ewB88",
-      "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | 佐藤輝明ハイライト",
-      "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
-      "channel": "MLB",
-      "published_at": "2026-11-28T05:00:02+00:00",
-      "url": "https://www.youtube.com/watch?v=3U9EM7ewB88"
-    },
-    {
-      "video_id": "yOL4auO8M1s",
-      "title": "Tarik Skubal's MLB career highlights! (Mets signed 2x Cy Young winner to 9-year deal)",
-      "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
-      "channel": "MLB",
-      "published_at": "2026-11-26T01:00:34+00:00",
-      "url": "https://www.youtube.com/watch?v=yOL4auO8M1s"
     }
   ]
 }
