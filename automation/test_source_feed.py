@@ -184,5 +184,17 @@ class SourceFeedTests(unittest.TestCase):
         ).encode()
         self.assertIsNotNone(source_feed.article(ok_en_html, source, Mock(return_value=normal.getvalue())))
 
+    def test_short_video_clip_post_is_collected(self):
+        fake_mp4 = b"\x00\x00\x00\x18ftypmp42\x00\x00\x00\x00mp42isom"
+        raw = (
+            '<div class="article-head"><h4>강아지 슬라이딩 짧은 영상</h4></div>'
+            '<div class="rhymix_content"><p>귀엽네요</p>'
+            '<video autoplay loop muted playsinline><source src="https://www.dogdrip.net/files/clip.mp4" type="video/mp4"></video></div>'
+        ).encode()
+        item = source_feed.article(raw, "https://www.dogdrip.net/dogdrip/739999002", Mock(return_value=fake_mp4))
+        self.assertIsNotNone(item)
+        self.assertEqual(len(item["images"]), 1)
+        self.assertEqual(item["images"][0]["mime"], "video/mp4")
+
 if __name__ == "__main__":
     unittest.main()

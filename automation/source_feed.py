@@ -258,6 +258,30 @@ def unreadable_tall_image(data):
     return min(width, height) < 100 or height >= 1000 and width * min(1, 1600 / height) < 500
 
 
+def detect_video_mime(data):
+    if len(data) >= 12 and data[4:8] == b"ftyp":
+        return "video/mp4"
+    if len(data) >= 4 and data[:4] == b"\x1a\x45\xdf\xa3":
+        return "video/webm"
+    return None
+
+
+def _replace_videos_with_placeholders(soup, body):
+    for vid in list(body.select("video")):
+        vsrc = (vid.get("data-original") or vid.get("data-src") or vid.get("src") or "").strip()
+        if not vsrc:
+            for st in vid.select("source"):
+                cand = (st.get("data-original") or st.get("data-src") or st.get("src") or "").strip()
+                if cand:
+                    vsrc = cand
+                    if ".mp4" in cand.lower() or "mp4" in (st.get("type") or "").lower():
+                        break
+        if not vsrc:
+            return False
+        vid.replace_with(soup.new_tag("img", src=vsrc, alt=""))
+    return True
+
+
 def article(raw, url, download=None):
     download = download or public_download
     soup = BeautifulSoup(raw, "html.parser")
@@ -276,7 +300,9 @@ def article(raw, url, download=None):
         title, body = soup.select_one("h2 a"), soup.select_one("#wrap_copy")
     else:
         title, body = soup.select_one(".viewSubjectDiv"), soup.select_one(".viewContent")
-    if title is None or body is None or body.select_one("video, iframe, audio, object, embed, canvas, svg"):
+    if title is None or body is None or body.select_one("iframe, audio, object, embed, canvas, svg"):
+        return None
+    if not _replace_videos_with_placeholders(soup, body):
         return None
     published_at = extract_published_at(soup, body)
     if is_stale_article(published_at):
@@ -326,6 +352,18 @@ def article(raw, url, download=None):
                 raise
             data = download(displayed, referer=url)
             image_url = displayed
+        video_mime = detect_video_mime(data)
+        if video_mime:
+            if len(data) > 20 * 1024 * 1024:
+                return None
+            digest = hashlib.sha256(data).hexdigest()
+            if digest in seen:
+                image.decompose()
+                continue
+            seen.add(digest)
+            image.attrs = {"src": "asset:" + digest, "alt": ""}
+            images.append({"digest": digest, "source_url": image_url, "mime": video_mime})
+            continue
         extra_image = len(body_images) > 1 or len(body.get_text(" ", strip=True)) >= 80
         marker = " ".join((image.get("alt") or "", image.get("title") or "",
                            " ".join(image.get("class", [])), image.get("id") or "",
