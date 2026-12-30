@@ -308,6 +308,14 @@ def article(raw, url, download=None):
     published_at = extract_published_at(soup, body)
     if is_stale_article(published_at):
         return None
+    if title is not None and re.search(r"(?:\.{2,}|…)\s*$", title.get_text(" ", strip=True)):
+        og = soup.select_one('meta[property="og:title"]')
+        full_cand = (og.get("content") if og else "") or (soup.title.get_text(" ", strip=True) if soup.title else "")
+        full_cand = re.sub(r"\s*[-|·:]\s*(?:DogDrip\.Net|개드립|에펨코리아|FMKorea|웃긴대학|오늘의유머).*$", "", str(full_cand or ""), flags=re.I).strip()
+        prefix = re.sub(r"(?:\.{2,}|…)\s*$", "", title.get_text(" ", strip=True)).strip()
+        if full_cand and len(full_cand) > len(prefix) and not re.search(r"(?:\.{2,}|…)\s*$", full_cand):
+            title = soup.new_tag("span")
+            title.string = full_cand
     full_text = title.get_text(" ", strip=True) + " " + body.get_text(" ", strip=True)
     if CONTROVERSIAL_TOPIC_RE.search(full_text):
         return None
