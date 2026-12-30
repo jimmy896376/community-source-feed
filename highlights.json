@@ -1,13 +1,37 @@
 {
-  "generated_at": "2026-12-30T03:46:00.278334+00:00",
+  "generated_at": "2026-12-30T11:49:35.376835+00:00",
   "videos": [
     {
-      "video_id": "3dTA356c-5A",
-      "title": "[프리미어리그] 18R 토트넘 vs 브라이튼 2분 하이라이트",
-      "channel_id": "UCnBht7BrOx-A328KFXgysqQ",
-      "channel": "쿠팡플레이 스포츠",
-      "published_at": "2026-12-29T22:41:33+00:00",
-      "url": "https://www.youtube.com/watch?v=3dTA356c-5A"
+      "video_id": "zU4W0A4xFEs",
+      "title": "EXTENDED: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-30T07:27:33+00:00",
+      "url": "https://www.youtube.com/watch?v=zU4W0A4xFEs"
+    },
+    {
+      "video_id": "SOWZJ7esEbk",
+      "title": "EXTENDED: HEAT at MAVERICKS | FULL GAME HIGHLIGHTS | December 29, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-30T06:50:28+00:00",
+      "url": "https://www.youtube.com/watch?v=SOWZJ7esEbk"
+    },
+    {
+      "video_id": "4G3BT_HMTNs",
+      "title": "ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-30T06:25:37+00:00",
+      "url": "https://www.youtube.com/watch?v=4G3BT_HMTNs"
+    },
+    {
+      "video_id": "DWuukpjQWaQ",
+      "title": "76ERS at KINGS | FULL GAME HIGHLIGHTS | December 29, 2026",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2026-12-30T05:52:06+00:00",
+      "url": "https://www.youtube.com/watch?v=DWuukpjQWaQ"
     },
     {
       "video_id": "Pk4xnN9T9Wg",
@@ -24,30 +48,6 @@
       "channel": "FIFA",
       "published_at": "2026-12-29T12:30:24+00:00",
       "url": "https://www.youtube.com/watch?v=rhSNgElZ3oU"
-    },
-    {
-      "video_id": "ZFcFWPrkXK4",
-      "title": "EXTENDED: WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December 28, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-29T06:54:38+00:00",
-      "url": "https://www.youtube.com/watch?v=ZFcFWPrkXK4"
-    },
-    {
-      "video_id": "2gYxDCWaUQs",
-      "title": "TIMBERWOLVES at NUGGETS | FULL GAME HIGHLIGHTS | December 28, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-29T06:25:52+00:00",
-      "url": "https://www.youtube.com/watch?v=2gYxDCWaUQs"
-    },
-    {
-      "video_id": "jdubmMyv2v4",
-      "title": "WARRIORS at SUNS | FULL GAME HIGHLIGHTS | December 28, 2026",
-      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
-      "channel": "NBA",
-      "published_at": "2026-12-29T04:51:31+00:00",
-      "url": "https://www.youtube.com/watch?v=jdubmMyv2v4"
     },
     {
       "video_id": "uRNX61J8Xys",
@@ -72,6 +72,62 @@
       "channel": "FIFA",
       "published_at": "2026-12-28T10:30:36+00:00",
       "url": "https://www.youtube.com/watch?v=Vpsy6f5UTWI"
+    },
+    {
+      "video_id": "ghWY7xeYO74",
+      "title": "Magic Mexico | The Hosts Breeze Past Ecuador The Round of 16 | 2026 World Cup Highlights",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-28T00:30:25+00:00",
+      "url": "https://www.youtube.com/watch?v=ghWY7xeYO74"
+    },
+    {
+      "video_id": "84tEaiKBWRk",
+      "title": "[여자프로농구] 삼성생명 vs 신한은행ㅣ5분 하이라이트 (12.25)",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-25T09:20:52+00:00",
+      "url": "https://www.youtube.com/watch?v=84tEaiKBWRk"
+    },
+    {
+      "video_id": "kO0mc5KBnT8",
+      "title": "[수페르코파 이탈리아나] 인터 밀란 vs 라치오 3분 하이라이트｜SPOTV FOOTBALL",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-23T05:00:30+00:00",
+      "url": "https://www.youtube.com/watch?v=kO0mc5KBnT8"
+    },
+    {
+      "video_id": "6UbiOg5bCWQ",
+      "title": "[여자프로농구] 우리은행 vs 삼성생명ㅣ5분 하이라이트 (12.20)",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-20T09:28:30+00:00",
+      "url": "https://www.youtube.com/watch?v=6UbiOg5bCWQ"
+    },
+    {
+      "video_id": "y4OZoCILJLw",
+      "title": "[26/27 세리에A] 16R AC 밀란 vs 코모 3분 하이라이트｜SPOTV FOOTBALL",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-20T05:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=y4OZoCILJLw"
+    },
+    {
+      "video_id": "3U9EM7ewB88",
+      "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | 佐藤輝明ハイライト",
+      "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
+      "channel": "MLB",
+      "published_at": "2026-11-28T05:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=3U9EM7ewB88"
+    },
+    {
+      "video_id": "yOL4auO8M1s",
+      "title": "Tarik Skubal's MLB career highlights! (Mets signed 2x Cy Young winner to 9-year deal)",
+      "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
+      "channel": "MLB",
+      "published_at": "2026-11-26T01:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=yOL4auO8M1s"
     }
   ]
 }
