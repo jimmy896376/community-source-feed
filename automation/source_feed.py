@@ -33,7 +33,8 @@ CONTROVERSIAL_TOPIC_RE = re.compile(
     r"사이버\s*렉카|(?<![가-힣])렉카(?:들|질|충|유튜버|방송)?(?=$|[\s,.?!~은는이가을를도만])"
     r"|(?<![A-Za-z])bj(?![A-Za-z])"
     r"|엑셀\s*방송|리트냥이|세무냥이|분신\s*시도"
-    r"|가세연|가로세로연구소|김세의|돔구장\s*유치\s*전라도|(?<![가-힣])(?:전라도|경상도)(?=\s*(?:탈락|비하|차별|특징|종특|패스))|국민\s*\d+%\s*살기\s*좋다|조진웅\s*실드|국민연금\s*\d+\s*조.*증발|(?<![가-힣])보씨오(?=$|[\s,.?!~])",
+    r"|가세연|가로세로연구소|김세의|돔구장\s*유치\s*전라도|(?<![가-힣])(?:전라도|경상도)(?=\s*(?:탈락|비하|차별|특징|종특|패스))|국민\s*\d+%\s*살기\s*좋다|조진웅\s*실드|국민연금\s*\d+\s*조.*증발|(?<![가-힣])보씨오(?=$|[\s,.?!~])"
+    r"|무안공항\s*참사|제주항공\s*참사|맘충|한남충|김치녀|(?:싸우다|화해\s*후|하는)\s*ㅅㅅ|(?<![가-힣A-Za-z])ㅅㅅ(?=\s*(?:vs|후기|썰|횟수|체위|경험))",
     re.I,
 )
 _DATETIME_RE = re.compile(r"\b(20\d{2})[-./](\d{1,2})[-./](\d{1,2})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?\b")
@@ -320,7 +321,7 @@ def article(raw, url, download=None):
     if CONTROVERSIAL_TOPIC_RE.search(full_text):
         return None
     if sid.startswith(("hu:", "dd:")):
-        if re.search(r"웃대|웃긴대학|개드립|개붕이?|붐업|여러분|(?<![가-힣])님들|회원님들?|(?:여기|이곳)\s*(?:계신\s*)?분들|(?:먹을|받을|가져갈|필요한|원하는)\s*사람|(?:살면|살면\s*더)\s*우대|(?:해주셈|해줘요|해주실|인증샷\s*받을)", full_text):
+        if re.search(r"웃대|웃긴대학|개드립|개붕이?|붐업|개추|(?<![가-힣])(?:메|롤|던|원|블|주|코|헬|차|축|야|농|배|갤)붕이(?:들)?(?=$|[^가-힣])|여러분|(?<![가-힣])님들|회원님들?|(?:여기|이곳)\s*(?:계신\s*)?분들|(?:먹을|받을|가져갈|필요한|원하는)\s*사람|(?:살면|살면\s*더)\s*우대|(?:해주셈|해줘요|해주실|인증샷\s*받을)", full_text):
             return None
     for node in body.select("script, style, .member_plate, .member-info, .profile, .avatar, .sign, .author"):
         node.decompose()
@@ -420,7 +421,9 @@ def article(raw, url, download=None):
         return None
     if len(body.get_text(" ", strip=True)) < 30 and not images:
         return None
-    result = {"title": title.get_text(" ", strip=True), "body": body.decode_contents(), "images": images}
+    clean_t = re.sub(r"^\s*싱글벙글\s+(?!지구촌갤)", "", title.get_text(" ", strip=True)).strip()
+    clean_t = re.sub(r"\s+[ㅡㅜㅠ]\s*$", "", clean_t).strip()
+    result = {"title": clean_t, "body": body.decode_contents(), "images": images}
     if published_at is not None:
         result["published_at"] = published_at.isoformat()
     return result

@@ -187,14 +187,28 @@ class SourceFeedTests(unittest.TestCase):
     def test_short_video_clip_post_is_collected(self):
         fake_mp4 = b"\x00\x00\x00\x18ftypmp42\x00\x00\x00\x00mp42isom"
         raw = (
-            '<div class="article-head"><h4>강아지 슬라이딩 짧은 영상</h4></div>'
+            '<div class="article-head"><h4>싱글벙글 강아지 슬라이딩 짧은 영상 ㅡ</h4></div>'
             '<div class="rhymix_content"><p>귀엽네요</p>'
             '<video autoplay loop muted playsinline><source src="https://www.dogdrip.net/files/clip.mp4" type="video/mp4"></video></div>'
         ).encode()
         item = source_feed.article(raw, "https://www.dogdrip.net/dogdrip/739999002", Mock(return_value=fake_mp4))
         self.assertIsNotNone(item)
+        self.assertEqual(item["title"], "강아지 슬라이딩 짧은 영상")
         self.assertEqual(len(item["images"]), 1)
         self.assertEqual(item["images"][0]["mime"], "video/mp4")
+
+        for bad_title in (
+            "올해 마흔 된 사람 개추 ㅋㅋㅋㅋ",
+            "싱글벙글 싸우다 하는 ㅅㅅ vs 화해 후 ㅅㅅ",
+            "동네 1개 뿐인 소아과 민원으로 폐원 시킨 맘충 ㅡ",
+            "무안공항 참사 중간보고서 읽은 생각",
+            "군대에서 사고난 메붕이...",
+        ):
+            bad_raw = (
+                f'<div class="article-head"><h4>{bad_title}</h4></div>'
+                '<div class="rhymix_content"><p>일반 본문 텍스트가 충분히 길게 들어갑니다만 제목 필터에서 걸러져야 합니다.</p></div>'
+            ).encode()
+            self.assertIsNone(source_feed.article(bad_raw, "https://www.dogdrip.net/dogdrip/739999003", Mock(return_value=fake_mp4)))
 
 if __name__ == "__main__":
     unittest.main()
