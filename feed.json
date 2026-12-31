@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:45:52.724497+00:00",
+  "generated_at": "2026-12-31T21:53:43.457846+00:00",
   "posts": [
     {
       "source_id": "dd:742313510",
@@ -412,6 +412,19 @@
       ]
     },
     {
+      "source_id": "dd:742258184",
+      "source_url": "https://www.dogdrip.net/dogdrip/742258184",
+      "title": "친정집에서 신의물질로 만든 냄비를 찾은 사람",
+      "body": "<p><img alt=\"image.png\" src=\"asset:2acdd3476604337ca65fe5ef03768c0832d558fa895e2cee56f9756bb8f1ccff\"/></p>\n<p> </p>\n<p>이딴게 세상에 존재하다니</p>",
+      "images": [
+        {
+          "digest": "2acdd3476604337ca65fe5ef03768c0832d558fa895e2cee56f9756bb8f1ccff",
+          "source_url": "https://www.dogdrip.net/dvs/d/26/12/31/e7841eb8ec986db601c3e3afeb83701d.png",
+          "mime": "image/png"
+        }
+      ]
+    },
+    {
       "source_id": "dd:742257212",
       "source_url": "https://www.dogdrip.net/dogdrip/742257212",
       "title": "\"뱀파이어는 햇빛을 쬐면 재가 되는 거잖아?\"",
@@ -591,24 +604,6 @@
       ]
     },
     {
-      "source_id": "dd:742245833",
-      "source_url": "https://www.dogdrip.net/dogdrip/742245833",
-      "title": "부자들이 취미로 하는 카페 가면 안 되는 이유 ㄷㄷㄷ;;",
-      "body": "<p><img alt=\"25892.webp\" src=\"asset:3c7197e395e219fedcf76e04a5bc00faa4acdd2260e969715d1c75bcb80a0b9f\"/></p>\n<p><img alt=\"25893.webp\" src=\"asset:1376fd9ecf7a99e963b93d2ad5b572eb47329bc896f7ddbb1bf54da89c8ef6d4\"/></p>",
-      "images": [
-        {
-          "digest": "3c7197e395e219fedcf76e04a5bc00faa4acdd2260e969715d1c75bcb80a0b9f",
-          "source_url": "https://www.dogdrip.net/dvs/d/26/12/31/7662efd6bff34eaeeb25046a2af9d9d1.webp",
-          "mime": "image/webp"
-        },
-        {
-          "digest": "1376fd9ecf7a99e963b93d2ad5b572eb47329bc896f7ddbb1bf54da89c8ef6d4",
-          "source_url": "https://www.dogdrip.net/dvs/d/26/12/31/2ddc2f84150b5a3d70ea052e3aea64b6.webp",
-          "mime": "image/webp"
-        }
-      ]
-    },
-    {
       "source_id": "hu:1438188",
       "source_url": "https://m.humoruniv.com/board/read.html?table=pds&page=0&number=1438188&from=best",
       "title": "41만km 주행한 k5엔진상태",
@@ -676,25 +671,6 @@
       "published_at": "2026-12-31T09:20:53+00:00"
     },
     {
-      "source_id": "hu:1438270",
-      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1438270",
-      "title": "부자들이 취미로 하는 카페 가면 안 되는 이유",
-      "body": "\n<p>\n\n</p><div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:3c7197e395e219fedcf76e04a5bc00faa4acdd2260e969715d1c75bcb80a0b9f\"/></div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:1376fd9ecf7a99e963b93d2ad5b572eb47329bc896f7ddbb1bf54da89c8ef6d4\"/></div></div>\n<p></p>\n",
-      "images": [
-        {
-          "digest": "3c7197e395e219fedcf76e04a5bc00faa4acdd2260e969715d1c75bcb80a0b9f",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s9d7518001_e4b9c624ddb4faf328393ee39894e8c70c58784f.webp",
-          "mime": "image/webp"
-        },
-        {
-          "digest": "1376fd9ecf7a99e963b93d2ad5b572eb47329bc896f7ddbb1bf54da89c8ef6d4",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s9d7518002_3fe53267fde6e0fafcbeb13b0963135786fc8bdf.webp",
-          "mime": "image/webp"
-        }
-      ],
-      "published_at": "2026-12-31T12:09:26+00:00"
-    },
-    {
       "source_id": "hu:1438278",
       "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1438278",
       "title": "야 츄츄 휴지심 보다 큰놈들만 추천 때려봐",
@@ -707,6 +683,20 @@
         }
       ],
       "published_at": "2026-12-31T11:08:26+00:00"
+    },
+    {
+      "source_id": "hu:1438286",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1438286",
+      "title": "갑자기 모르는 번호로 전화가 와서 애완견 이름을 댐.jpg",
+      "body": "\n<p>\n\n</p><div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:c7a0b2202c4fa0a8ea16821f6d1332f45c3478cadeda8d39ddf115f45b51892c\"/></div></div>\n<p></p>\n",
+      "images": [
+        {
+          "digest": "c7a0b2202c4fa0a8ea16821f6d1332f45c3478cadeda8d39ddf115f45b51892c",
+          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_se9ecf3001_d560044d0947bb240a75f6b9970e06353e48ecf6.webp",
+          "mime": "image/webp"
+        }
+      ],
+      "published_at": "2026-12-31T12:20:27+00:00"
     },
     {
       "source_id": "hu:1438281",
@@ -743,34 +733,6 @@
       "published_at": "2026-12-31T02:59:13+00:00"
     },
     {
-      "source_id": "hu:1438286",
-      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1438286",
-      "title": "갑자기 모르는 번호로 전화가 와서 애완견 이름을 댐.jpg",
-      "body": "\n<p>\n\n</p><div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:c7a0b2202c4fa0a8ea16821f6d1332f45c3478cadeda8d39ddf115f45b51892c\"/></div></div>\n<p></p>\n",
-      "images": [
-        {
-          "digest": "c7a0b2202c4fa0a8ea16821f6d1332f45c3478cadeda8d39ddf115f45b51892c",
-          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_se9ecf3001_d560044d0947bb240a75f6b9970e06353e48ecf6.webp",
-          "mime": "image/webp"
-        }
-      ],
-      "published_at": "2026-12-31T12:20:27+00:00"
-    },
-    {
-      "source_id": "hu:1438282",
-      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1438282",
-      "title": "새해 복 많이 받으세요!",
-      "body": "\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:2cbb3a339d3d253fc986bb719b500f889fa668f15c4f8dedff1c9912868c9f00\"/>\n</div>\n</div>\n</div>\n<p>\n\n\t설마 나 1등인가? \n\n</p>\n",
-      "images": [
-        {
-          "digest": "2cbb3a339d3d253fc986bb719b500f889fa668f15c4f8dedff1c9912868c9f00",
-          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_w8ba7e4001_99a289cbc11a9965c7c42e3f9bb8603b0b94b401.jpg",
-          "mime": "image/jpeg"
-        }
-      ],
-      "published_at": "2026-12-31T15:00:00+00:00"
-    },
-    {
       "source_id": "hu:1438287",
       "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1438287",
       "title": "한국에서 성범죄자 전과자로 살면서 느낀점",
@@ -804,18 +766,56 @@
       "published_at": "2026-12-31T12:49:59+00:00"
     },
     {
-      "source_id": "hu:1438249",
-      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&pg=1&number=1438249",
-      "title": "야심차게 발표했던 모두의 AI 최신 근황",
-      "body": "\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:27a1f0ebb074eaa4c64bdb2ad6ec81fbf1a954dec0e592f5c4213d58c21bffe1\"/>\n</div>\n</div>\n</div>\n<p>\n\n\t저렴한 요금제 찾아달라고 하니까 KT만 찾아줌<br/>왜 KT만있냐고 하니까 다른건 검색도 안했다고함 ㅋ\n\n</p>\n",
+      "source_id": "hu:1438282",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1438282",
+      "title": "새해 복 많이 받으세요!",
+      "body": "\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:2cbb3a339d3d253fc986bb719b500f889fa668f15c4f8dedff1c9912868c9f00\"/>\n</div>\n</div>\n</div>\n<p>\n\n\t설마 나 1등인가? \n\n</p>\n",
       "images": [
         {
-          "digest": "27a1f0ebb074eaa4c64bdb2ad6ec81fbf1a954dec0e592f5c4213d58c21bffe1",
-          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_w1ea576001_5ed8e9f8ae3762426cdc4ba915eb714869f7aa3c.jpg",
+          "digest": "2cbb3a339d3d253fc986bb719b500f889fa668f15c4f8dedff1c9912868c9f00",
+          "source_url": "https://down.humoruniv.com/hwiparambbs/data/pds/a_w8ba7e4001_99a289cbc11a9965c7c42e3f9bb8603b0b94b401.jpg",
           "mime": "image/jpeg"
         }
       ],
-      "published_at": "2026-12-31T01:07:19+00:00"
+      "published_at": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "source_id": "hu:1438291",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1438291",
+      "title": "AI 때문에 전세계적으로 문제되고 있는 거",
+      "body": "\n<p>\n\n</p><div>\n<div>\n<div>\n<div>\n\n\n\n<div>\n\n<img alt=\"\" src=\"asset:1ad8477f1f616ab461fc1666f1327223e052712bdf22560a43ab65e4dbfffb3b\"/>\n</div>\n</div>\n</div></div>\n<div>\n<div>\n<div>\n<div>\n\n<img alt=\"\" src=\"asset:6a877da7416dff39344d5a619ce1332303d9a77332103a348b6c4d2fbe0643cb\"/>\n</div>\n</div>\n</div></div>\n<div>\n<div>\n<div>\n<div>\n\n<img alt=\"\" src=\"asset:b0aa7e90e453c254400f344545c2f7554e3cc9e2d4b1d8931f2b08f8ede59e98\"/>\n</div>\n</div>\n</div></div></div>\n<p></p>\n",
+      "images": [
+        {
+          "digest": "1ad8477f1f616ab461fc1666f1327223e052712bdf22560a43ab65e4dbfffb3b",
+          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_sa9d1f1001_9f3e48b0a96ba11ac50aae0a78a112f91e15752f.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "6a877da7416dff39344d5a619ce1332303d9a77332103a348b6c4d2fbe0643cb",
+          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_sa9d1f1002_fb0e30cccadbacfe20a851bcb9ccbc2ac4aa6185.jpg",
+          "mime": "image/jpeg"
+        },
+        {
+          "digest": "b0aa7e90e453c254400f344545c2f7554e3cc9e2d4b1d8931f2b08f8ede59e98",
+          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_sa9d1f1003_432598086180390fcfbb36e4e159adb8f9d94f51.jpg",
+          "mime": "image/jpeg"
+        }
+      ],
+      "published_at": "2026-12-31T06:03:08+00:00"
+    },
+    {
+      "source_id": "hu:1438290",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&number=1438290",
+      "title": "학창시절에 별명 없었으면 찐따 아니냐?",
+      "body": "\n<p>\n\n</p><div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:b71d3eb12c1778524e388dce5725edf33001851dff49eb2d7723d30a22a0bf66\"/></div></div>\n<p></p>\n",
+      "images": [
+        {
+          "digest": "b71d3eb12c1778524e388dce5725edf33001851dff49eb2d7723d30a22a0bf66",
+          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_se56b2e001_0f6cf27e5b8b6ca188ef09007a609cf2eac315d0.webp",
+          "mime": "image/webp"
+        }
+      ],
+      "published_at": "2026-12-31T05:47:26+00:00"
     },
     {
       "source_id": "hu:1438256",
@@ -864,6 +864,25 @@
         }
       ],
       "published_at": "2026-12-30T20:02:37+00:00"
+    },
+    {
+      "source_id": "hu:1438270",
+      "source_url": "https://m.humoruniv.com/board/read.html?table=pds&pg=1&number=1438270",
+      "title": "부자들이 취미로 하는 카페 가면 안 되는 이유",
+      "body": "\n<p>\n\n</p><div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:3c7197e395e219fedcf76e04a5bc00faa4acdd2260e969715d1c75bcb80a0b9f\"/></div>\n<div>\n<span>\n\n</span> <img alt=\"\" src=\"asset:1376fd9ecf7a99e963b93d2ad5b572eb47329bc896f7ddbb1bf54da89c8ef6d4\"/></div></div>\n<p></p>\n",
+      "images": [
+        {
+          "digest": "3c7197e395e219fedcf76e04a5bc00faa4acdd2260e969715d1c75bcb80a0b9f",
+          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s9d7518001_e4b9c624ddb4faf328393ee39894e8c70c58784f.webp",
+          "mime": "image/webp"
+        },
+        {
+          "digest": "1376fd9ecf7a99e963b93d2ad5b572eb47329bc896f7ddbb1bf54da89c8ef6d4",
+          "source_url": "https://down.humoruniv.com//hwiparambbs/data/editor/pdswait/e_s9d7518002_3fe53267fde6e0fafcbeb13b0963135786fc8bdf.webp",
+          "mime": "image/webp"
+        }
+      ],
+      "published_at": "2026-12-31T12:09:26+00:00"
     },
     {
       "source_id": "hu:1438263",
