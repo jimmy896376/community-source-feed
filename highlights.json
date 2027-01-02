@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:11:00.353524+00:00",
+  "generated_at": "2027-01-02T05:56:18.025049+00:00",
   "videos": [
     {
       "video_id": "JXFEXD3R8-M",
@@ -16,30 +16,6 @@
       "channel": "FIFA",
       "published_at": "2026-12-31T12:30:36+00:00",
       "url": "https://www.youtube.com/watch?v=05GID0feM14"
-    },
-    {
-      "video_id": "ZVbJ2aHaJfs",
-      "title": "Croatia v Denmark | 2018 World Cup 1-Minute Match Highlights",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-30T22:30:09+00:00",
-      "url": "https://www.youtube.com/watch?v=ZVbJ2aHaJfs"
-    },
-    {
-      "video_id": "Pk4xnN9T9Wg",
-      "title": "Perisic Scores 90th Minute! | Iceland 1-2 Croatia | 2018 World Cup Group Stage Highlights",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-29T22:30:10+00:00",
-      "url": "https://www.youtube.com/watch?v=Pk4xnN9T9Wg"
-    },
-    {
-      "video_id": "rhSNgElZ3oU",
-      "title": "Quickfire Double Sends France Into The Semi Finals | France v Morocco | 2026 World Cup Highlights",
-      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
-      "channel": "FIFA",
-      "published_at": "2026-12-29T12:30:24+00:00",
-      "url": "https://www.youtube.com/watch?v=rhSNgElZ3oU"
     }
   ]
 }
