@@ -1,13 +1,53 @@
 {
-  "generated_at": "2027-01-02T05:56:18.025049+00:00",
+  "generated_at": "2027-01-02T11:11:29.156291+00:00",
   "videos": [
     {
-      "video_id": "JXFEXD3R8-M",
-      "title": "SPURS at WIZARDS | FULL GAME HIGHLIGHTS | January 1, 2027",
+      "video_id": "eoq_Q7CWijU",
+      "title": "[여자프로농구] 삼성생명 vs BNK 썸ㅣ5분 하이라이트 (01.02)",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2027-01-02T07:22:41+00:00",
+      "url": "https://www.youtube.com/watch?v=eoq_Q7CWijU"
+    },
+    {
+      "video_id": "0uOOv7e-21o",
+      "title": "EXTENDED: 76ERS at BUCKS | FULL GAME HIGHLIGHTS | January 1, 2027",
       "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
       "channel": "NBA",
-      "published_at": "2027-01-02T00:44:54+00:00",
-      "url": "https://www.youtube.com/watch?v=JXFEXD3R8-M"
+      "published_at": "2027-01-02T06:21:50+00:00",
+      "url": "https://www.youtube.com/watch?v=0uOOv7e-21o"
+    },
+    {
+      "video_id": "egd-JF1C89I",
+      "title": "CELTICS at JAZZ | FULL GAME HIGHLIGHTS | January 1, 2027",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2027-01-02T05:15:31+00:00",
+      "url": "https://www.youtube.com/watch?v=egd-JF1C89I"
+    },
+    {
+      "video_id": "HcPyl-yiZl4",
+      "title": "MAVERICKS at ROCKETS | FULL GAME HIGHLIGHTS | January 1, 2027",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2027-01-02T04:43:10+00:00",
+      "url": "https://www.youtube.com/watch?v=HcPyl-yiZl4"
+    },
+    {
+      "video_id": "-1zQTCTua4U",
+      "title": "76ERS at BUCKS | FULL GAME HIGHLIGHTS | January 1, 2027",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2027-01-02T03:42:11+00:00",
+      "url": "https://www.youtube.com/watch?v=-1zQTCTua4U"
+    },
+    {
+      "video_id": "UqLUqdkWj9c",
+      "title": "CLIPPERS at RAPTORS | FULL GAME HIGHLIGHTS | January 1, 2027",
+      "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "channel": "NBA",
+      "published_at": "2027-01-02T03:17:07+00:00",
+      "url": "https://www.youtube.com/watch?v=UqLUqdkWj9c"
     },
     {
       "video_id": "05GID0feM14",
@@ -16,6 +56,70 @@
       "channel": "FIFA",
       "published_at": "2026-12-31T12:30:36+00:00",
       "url": "https://www.youtube.com/watch?v=05GID0feM14"
+    },
+    {
+      "video_id": "ZVbJ2aHaJfs",
+      "title": "Croatia v Denmark | 2018 World Cup 1-Minute Match Highlights",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-30T22:30:09+00:00",
+      "url": "https://www.youtube.com/watch?v=ZVbJ2aHaJfs"
+    },
+    {
+      "video_id": "Pk4xnN9T9Wg",
+      "title": "Perisic Scores 90th Minute! | Iceland 1-2 Croatia | 2018 World Cup Group Stage Highlights",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-29T22:30:10+00:00",
+      "url": "https://www.youtube.com/watch?v=Pk4xnN9T9Wg"
+    },
+    {
+      "video_id": "rhSNgElZ3oU",
+      "title": "Quickfire Double Sends France Into The Semi Finals | France v Morocco | 2026 World Cup Highlights",
+      "channel_id": "UCpcTrCXblq78GZrTUTLWeBw",
+      "channel": "FIFA",
+      "published_at": "2026-12-29T12:30:24+00:00",
+      "url": "https://www.youtube.com/watch?v=rhSNgElZ3oU"
+    },
+    {
+      "video_id": "BlBjNKN0hpk",
+      "title": "[여자프로농구] 하나은행 vs 삼성생명ㅣ5분 하이라이트 (12.28)",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-28T12:21:10+00:00",
+      "url": "https://www.youtube.com/watch?v=BlBjNKN0hpk"
+    },
+    {
+      "video_id": "84tEaiKBWRk",
+      "title": "[여자프로농구] 삼성생명 vs 신한은행ㅣ5분 하이라이트 (12.25)",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-25T09:20:52+00:00",
+      "url": "https://www.youtube.com/watch?v=84tEaiKBWRk"
+    },
+    {
+      "video_id": "kO0mc5KBnT8",
+      "title": "[수페르코파 이탈리아나] 인터 밀란 vs 라치오 3분 하이라이트｜SPOTV FOOTBALL",
+      "channel_id": "UCtm_QoN2SIxwCE-59shX7Qg",
+      "channel": "SPOTV",
+      "published_at": "2026-12-23T05:00:30+00:00",
+      "url": "https://www.youtube.com/watch?v=kO0mc5KBnT8"
+    },
+    {
+      "video_id": "3U9EM7ewB88",
+      "title": "Japanese superstar Teruaki Sato signs with the Cubs! (World Baseball Classic highlights) | 佐藤輝明ハイライト",
+      "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
+      "channel": "MLB",
+      "published_at": "2026-11-28T05:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=3U9EM7ewB88"
+    },
+    {
+      "video_id": "yOL4auO8M1s",
+      "title": "Tarik Skubal's MLB career highlights! (Mets signed 2x Cy Young winner to 9-year deal)",
+      "channel_id": "UCoLrcjPV5PbUrUyXq5mjc_A",
+      "channel": "MLB",
+      "published_at": "2026-11-26T01:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=yOL4auO8M1s"
     }
   ]
 }
